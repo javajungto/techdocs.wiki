@@ -3,4 +3,4 @@
 * test
 ** test01
 
-[[여기|https://github.com/javajungto/techdocs/wiki/main2]]를 클릭
+[[main2 page|https://github.com/javajungto/techdocs/wiki/main2]]
